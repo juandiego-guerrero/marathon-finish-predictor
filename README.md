@@ -14,5 +14,8 @@ https://www.kaggle.com/rojour/boston-results
 - Metric: RMSE (minutes), with cross-validation
 - Deliverable: Streamlit dashboard with a predicted finish time and an uncertainty interval
 
+## Streamlit
+https://marathon-finish-predictor.streamlit.app/
+
 ## Status
 🚧 Working stage (ECON 3916 final project, Northeastern University)
