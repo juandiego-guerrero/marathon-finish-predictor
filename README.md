@@ -17,5 +17,8 @@ https://www.kaggle.com/rojour/boston-results
 ## Streamlit
 https://marathon-finish-predictor.streamlit.app/
 
+## Video
+https://youtu.be/dwJP0199Y9k
+
 ## Status
 🚧 Working stage (ECON 3916 final project, Northeastern University)
