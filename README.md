@@ -15,4 +15,4 @@ https://www.kaggle.com/rojour/boston-results
 - Deliverable: Streamlit dashboard with a predicted finish time and an uncertainty interval
 
 ## Status
-🚧 Proposal stage (ECON 3916 final project, Northeastern University)
+🚧 Working stage (ECON 3916 final project, Northeastern University)
