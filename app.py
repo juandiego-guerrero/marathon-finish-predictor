@@ -69,8 +69,8 @@ lo, hi = (float(v[0]) for v in interval([half], np.array([pred])))
 second_half = pred - half
 
 c1, c2, c3 = st.columns(3)
-c1.metric("Projected finish", fmt(pred))
-c2.metric("95% range", f"{fmt(lo)} to {fmt(hi)}")
+c1.metric("95% range", f"{fmt(lo)} to {fmt(hi)}")
+c2.metric("Projected finish (approx.)", fmt(pred))
 c3.metric("Projected second half", fmt(second_half),
           delta=f"{second_half - half:+.0f} min vs first half", delta_color="inverse")
 
